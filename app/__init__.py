@@ -1,0 +1,1 @@
+"""FAIR Calculator Application Package"""
